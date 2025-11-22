@@ -25,10 +25,10 @@ values
 
 insert into Doctor(doctor_name, hospital_id, specialization)
 values
-('Dr. Anup Singh Malhotra', 1, 'Pediatrics'),
-('Dr. Ganesh Adhikari', 2, 'Therapy'),
-('Dr. Ram Prasad Aryal', 1, 'cardiology'),
-('Dr. Bhumika Chand Thakuri', 3, 'Gynaecology');
+('Dr. Alice Palmer', 1, 'Pediatrics'),
+('Dr. Alice Palmer', 2, 'Therapy'),
+('Dr. Alice Palmer', 1, 'cardiology'),
+('Dr. Alice Palmer', 3, 'Gynaecology');
 
 Create table Patient (
 patient_id int auto_increment primary key,
@@ -39,10 +39,10 @@ foreign key (hospital_id) references Hospital(hospital_id));
 
 Insert into Patient(patient_name, patient_age, hospital_id, patient_id)
 values
-('Bhumika Chand', 20, 1,104),
-('Chuddant Shrestha', 10, 2,105),
-('Manjit Singh', 35, 2, 106),
-('Rishav Kumar Paudel', 45, 1, 107);
+('Alice Palmer', 20, 1,104),
+('Alice Palmer', 10, 2,105),
+('Alice Palmer', 35, 2, 106),
+('Alice Palmer', 45, 1, 107);
 
 Select *from Doctor;
 
