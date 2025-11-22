@@ -15,15 +15,7 @@ City varchar(255)
 
 Insert into Person (PersonID, LastName, FirstName, Address, City)
 values
-(1,'Chand','Bhumika','Lalitpur','Satdobato'),
-(2,'Singh','Manjit','Kavre', 'Banepa'),
-(3,'Shrestha','Chuddant','Kathmandu','Koteswor'),
-(4,'Sapkota','Praphulla','Kathmandu','Gaushala'),
-(5,'Yadav','Subash', 'Kavre','Banepa'),
-(6,'Singh','Mahesh','Kavre','Banepa'),
-(7,'Paudel','Thakur','Dang','Tulsipur'),
-(8,'Sharma','Bishnu','Dang','Parseni'),
-(9,'Paudel','Rishav', 'Kavre', 'Dhulikhel'),
+(6,'Palmer','Alice', 'Victoria', 'Aararat'),
 (10,'Palmer','Alice', 'Victoria', 'Aararat');
 
 Select *from Person;
